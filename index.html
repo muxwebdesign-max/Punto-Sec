@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto Sec | Tintorería Premium en Cádiz</title>
+    <!-- Favicons Icons -->
+    <link rel="icon" type="image/png" sizes="16x16" href="IMG/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="IMG/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="IMG/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="IMG/favicon-512x512.png">
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header & Nav -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="IMG/Log punto sec fondo transparente (sin subtitulo ).png" alt="Punto Sec Logo"
+                    class="logo-img">
+            </a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link" data-i18n="nav_home">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link" data-i18n="nav_services">Servicios</a></li>
+                    <li><a href="#resenas" class="nav-link" data-i18n="nav_reviews">Reseñas</a></li>
+                    <li><a href="#horario" class="nav-link" data-i18n="nav_location">Horario y Ubicación</a></li>
+                    <li><a href="promociones.html" class="nav-btn-outline" data-i18n="nav_promos">Promociones</a></li>
+                    <li class="custom-dropdown-container" id="lang-dropdown">
+                        <button class="custom-dropdown-btn" aria-haspopup="listbox" aria-expanded="false"
+                            id="lang-dropdown-btn">
+                            <span class="lang-text">ES</span> <span class="lang-icon">🇪🇸</span>
+                            <i class="fas fa-chevron-down dropdown-arrow"></i>
+                        </button>
+                        <ul class="custom-dropdown-menu" role="listbox" aria-labelledby="lang-dropdown-btn"
+                            id="lang-dropdown-menu">
+                            <li class="custom-dropdown-item active" role="option" aria-selected="true" data-value="es">
+                                <span class="lang-text-item">ES</span> <span class="lang-icon">🇪🇸</span>
+                            </li>
+                            <li class="custom-dropdown-item" role="option" aria-selected="false" data-value="en">
+                                <span class="lang-text-item">EN</span> <span class="lang-icon">🇬🇧</span>
+                            </li>
+                            <li class="custom-dropdown-item" role="option" aria-selected="false" data-value="de">
+                                <span class="lang-text-item">DE</span> <span class="lang-icon">🇩🇪</span>
+                            </li>
+                            <li class="custom-dropdown-item" role="option" aria-selected="false" data-value="fr">
+                                <span class="lang-text-item">FR</span> <span class="lang-icon">🇫🇷</span>
+                            </li>
+                            <li class="custom-dropdown-item" role="option" aria-selected="false" data-value="zh">
+                                <span class="lang-text-item">ZH</span> <span class="lang-icon">🇨🇳</span>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title" data-i18n="hero_title">Cuidado Premium<br>Para tus Prendas</h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">La tintorería de confianza en Cádiz. Elegancia,
+                    perfección y detalle en cada
+                    lavado.</p>
+                <div class="hero-actions">
+                    <a href="#servicios" class="btn btn-primary" data-i18n="hero_btn_services">Ver Servicios</a>
+                    <a href="#horario" class="btn btn-secondary" data-i18n="hero_btn_visit">Visítanos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="services section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="services_title">Servicios y Precios</h2>
+                    <p class="section-desc" data-i18n="services_desc">Cuidado experto con las técnicas más avanzadas
+                        para garantizar la máxima
+                        durabilidad y esplendor de sus tejidos.</p>
+                </div>
+
+                <div class="services-wrapper">
+                    <div class="price-card opacity-card slide-up-anim element-delay-1">
+                        <h3 class="price-card-title">Limpieza <span>(Precios desde)</span></h3>
+                        <ul class="price-list">
+                            <li><span class="service-item">Corbata</span>
+                                <div class="dotted-line"></div><span class="service-cost">4,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Jersey</span>
+                                <div class="dotted-line"></div><span class="service-cost">6,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Camisa</span>
+                                <div class="dotted-line"></div><span class="service-cost">6,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Falda/pantalón</span>
+                                <div class="dotted-line"></div><span class="service-cost">6,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Chaqueta/cazadora</span>
+                                <div class="dotted-line"></div><span class="service-cost">9,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Chaquetón</span>
+                                <div class="dotted-line"></div><span class="service-cost">12,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Vestido</span>
+                                <div class="dotted-line"></div><span class="service-cost">11,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Gabardina/abrigo</span>
+                                <div class="dotted-line"></div><span class="service-cost">13,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="price-card opacity-card slide-up-anim element-delay-2">
+                        <h3 class="price-card-title">Arreglos de Costura</h3>
+                        <ul class="price-list">
+                            <li><span class="service-item">Bajo pantalón</span>
+                                <div class="dotted-line"></div><span class="service-cost">7,95<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Bajo falda</span>
+                                <div class="dotted-line"></div><span class="service-cost">11,00<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Bajo chaqueta</span>
+                                <div class="dotted-line"></div><span class="service-cost">17,00<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Pantalón cremallera</span>
+                                <div class="dotted-line"></div><span class="service-cost">9,00<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Falda cremallera</span>
+                                <div class="dotted-line"></div><span class="service-cost">9,00<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Pantalón tiro</span>
+                                <div class="dotted-line"></div><span class="service-cost">11,00<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Chaqueta puños</span>
+                                <div class="dotted-line"></div><span class="service-cost">10,00<span
+                                        class="currency">€</span></span>
+                            </li>
+                            <li><span class="service-item">Chaquetón cremallera</span>
+                                <div class="dotted-line"></div><span class="service-cost">20,00<span
+                                        class="currency">€</span></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <style>
+                    @keyframes btnPulse {
+
+                        0%,
+                        100% {
+                            box-shadow: 0 0 0 0 rgba(0, 180, 216, 0.35);
+                        }
+
+                        50% {
+                            box-shadow: 0 0 0 10px rgba(0, 180, 216, 0);
+                        }
+                    }
+
+                    @keyframes arrowSlide {
+
+                        0%,
+                        100% {
+                            transform: translateX(0);
+                        }
+
+                        50% {
+                            transform: translateX(5px);
+                        }
+                    }
+
+                    .btn-mas-servicios {
+                        display: inline-flex;
+                        align-items: center;
+                        gap: .6rem;
+                        border: 2px solid var(--color-primary);
+                        color: var(--color-primary);
+                        background: transparent;
+                        border-radius: 50px;
+                        padding: .8rem 2rem;
+                        font-size: .9rem;
+                        font-weight: 700;
+                        letter-spacing: .08em;
+                        text-decoration: none;
+                        text-transform: uppercase;
+                        transition: background .35s ease, color .35s ease, transform .35s ease, box-shadow .35s ease;
+                        animation: btnPulse 2.4s ease-in-out infinite;
+                        position: relative;
+                        overflow: hidden;
+                    }
+
+                    .btn-mas-servicios::before {
+                        content: '';
+                        position: absolute;
+                        top: 0;
+                        left: -75%;
+                        width: 50%;
+                        height: 100%;
+                        background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .35), transparent);
+                        transform: skewX(-20deg);
+                        transition: left .6s ease;
+                    }
+
+                    .btn-mas-servicios:hover::before {
+                        left: 130%;
+                    }
+
+                    .btn-mas-servicios:hover {
+                        background: var(--color-primary);
+                        color: #fff;
+                        transform: translateY(-3px) scale(1.03);
+                        box-shadow: 0 12px 28px -8px rgba(0, 180, 216, .45);
+                        animation: none;
+                    }
+
+                    .btn-mas-servicios i {
+                        animation: arrowSlide 1.6s ease-in-out infinite;
+                        transition: animation .3s;
+                    }
+
+                    .btn-mas-servicios:hover i {
+                        animation: none;
+                        transform: translateX(4px);
+                    }
+                </style>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="servicios-completos.html" class="btn-mas-servicios">
+                        Más Servicios <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="resenas" class="reviews section text-light">
+            <div class="bg-collage-container">
+                <div class="collage-track">
+                    <img src="IMG/Decoracion/Fotos cinematograficas Puntosec.png" alt="Decoracion 1"
+                        class="collage-img">
+                    <img src="IMG/Decoracion/Fotos cinematograficas Puntossec (colage ).png" alt="Decoracion 2"
+                        class="collage-img">
+                    <img src="IMG/Decoracion/Gemini_Generated_Image_2sh8fa2sh8fa2sh8.png" alt="Decoracion 3"
+                        class="collage-img">
+                    <img src="IMG/Decoracion/Gemini_Generated_Image_3ks1xn3ks1xn3ks1.png" alt="Decoracion 4"
+                        class="collage-img">
+                </div>
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container" style="position: relative; z-index: 2;">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="reviews_title">Lo que dicen nuestros clientes</h2>
+                    <p class="section-desc" data-i18n="reviews_desc">Testimonios de quienes confían en nosotros sus
+                        prendas más preciadas.</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text" data-i18n="review_1_text">"Trato inmejorable y resultados impecables.
+                            Llevé un traje que pensaba
+                            que estaba perdido y lo dejaron como nuevo. Totalmente recomendados."</p>
+                        <h4 class="review-author">- Antonio Gomez de Barreda Lavin</h4>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text" data-i18n="review_2_text">"Muy cómodo, sobre todo cuando se te acumula la colada a causa del mal tiempo, te la llevas lavada y seca."</p>
+                        <h4 class="review-author">- M Luz Ortega Balbas</h4>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text" data-i18n="review_3_text">"Servicio de 10. Limpiaron un abrigo muy
+                            delicado y superaron mis
+                            expectativas. Además el local es precioso y la atención es exquisita."</p>
+                        <h4 class="review-author">- Luis J.Q.</h4>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text" data-i18n="review_4_text">"Me dejaron la chaqueta de lujo! Servicio rápido!"</p>
+                        <h4 class="review-author">- Jaime González García</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hours & Location Section -->
+        <section id="horario" class="location section">
+            <div class="container location-container">
+                <div class="location-info">
+                    <h2 class="section-title" data-i18n="location_title">Horario y Ubicación</h2>
+
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-text">
+                            <h3 data-i18n="location_address_title">Dirección</h3>
+                            <p>Av. Andalucía, 69, Cádiz</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="info-text">
+                            <h3 data-i18n="location_phone_title">Teléfono</h3>
+                            <p>691 03 08 74</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon"><i class="far fa-clock"></i></div>
+                        <div class="info-text">
+                            <h3 data-i18n="location_hours_title">Horario de Apertura</h3>
+                            <ul class="hours-list">
+                                <li><span data-i18n="hours_weekdays">Lunes - Viernes:</span> <span>9:30 - 14:00 y 17:00
+                                        - 20:00</span></li>
+                                <li><span data-i18n="hours_saturday">Sábados:</span> <span>10:00 - 13:30</span></li>
+                                <li><span data-i18n="hours_sunday">Domingos:</span> <span
+                                        data-i18n="hours_closed">Cerrado</span></li>
+                            </ul>
+
+                            <div class="status-indicator">
+                                <div id="store-status" class="status-badge" data-i18n="store_status_calc">Calculando
+                                    estado...</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3200.7381255551326!2d-6.281146223405785!3d36.51213077232231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd206a28291f3%3A0xe53bc1bf78bb2af2!2sAv.%20Andaluc%C3%ADa%2C%2069%2C%2011008%20C%C3%A1diz!5e0!3m2!1ses!2ses!4v1709748281111!5m2!1ses!2ses"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <!-- 3.1 Redes Sociales -->
+            <div class="footer-social">
+                <a href="https://www.facebook.com/punto.sec.5/?locale=es_LA" target="_blank"
+                    class="social-icon social-icon-interactive" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M22.675 0h-21.35C.597 0 0 .597 0 1.325v21.351C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.597 1.323-1.324V1.325C24 .597 23.403 0 22.675 0z" />
+                    </svg>
+                </a>
+                <span class="social-icon" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                    </svg>
+                </span>
+            </div>
+
+            <!-- 3.2 Recomendaciones -->
+            <div class="footer-recommendations">
+                <h3 data-i18n="footer_rules_title">Normas del establecimiento</h3>
+                <div class="recom-list">
+                    <div class="recom-item">
+                        <div class="recom-text" data-i18n="recom_smoking">Prohibido fumar.</div>
+                        <div class="recom-icon"><i class="fas fa-smoking-ban"></i></div>
+                    </div>
+                    <div class="recom-item">
+                        <div class="recom-text" data-i18n="recom_cash">Solo efectivo.</div>
+                        <div class="recom-icon"><i class="fas fa-money-bill-wave"></i></div>
+                    </div>
+                    <div class="recom-item">
+                        <div class="recom-text" data-i18n="recom_donation">Transcurrido 1 año desde la fecha de
+                            recepción de las prendas en la
+                            tienda y no hayan sido retiradas por el cliente, se donarán a organizaciones no
+                            gubernamentales.</div>
+                        <div class="recom-icon"><i class="fas fa-calendar-times"></i></div>
+                    </div>
+                    <div class="recom-item">
+                        <div class="recom-text" data-i18n="recom_receipt">Los clientes que no entreguen el resguardo
+                            para recoger sus prendas
+                            deberán rellenar el impreso correspondiente y pasar a recogerlas el día siguiente.</div>
+                        <div class="recom-icon"><i class="fas fa-file-signature"></i></div>
+                    </div>
+                    <div class="recom-item">
+                        <div class="recom-text" data-i18n="recom_advance">En alfombras, barbour, peluches, arreglos de
+                            costura y pieles se abonará
+                            el 50% por adelantado.</div>
+                        <div class="recom-icon"><i class="fas fa-percentage"></i></div>
+                    </div>
+                    <div class="recom-item">
+                        <div class="recom-text" data-i18n="recom_measures">La empresa no se hace responsable de las
+                            medidas de costuras tomadas por
+                            el cliente. En caso de rehacer el arreglo de costura se abonará como otro servicio.</div>
+                        <div class="recom-icon"><i class="fas fa-ruler-combined"></i></div>
+                    </div>
+                    <div class="recom-item" style="grid-column: 1 / -1; max-width: 50%; margin: 0 auto;">
+                        <div class="recom-text" data-i18n="recom_items">La empresa no se hace responsable de rotura de
+                            cremalleras, botones,
+                            lentejuelas, pedrería y todo tipo de adornos y abalorios.</div>
+                        <div class="recom-icon"><i class="fas fa-cut"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3.3 Guía de Etiquetado (Refactorizada) -->
+
+            <div class="footer-labels-header">
+                <h3 data-i18n="footer_labels_title">Etiquetado para la limpieza de prendas</h3>
+            </div>
+            <div class="footer-labels">
+                <!-- Columna 1: Limpieza en Seco -->
+                <div class="labels-col">
+                    <h4 data-i18n="dry_cleaning_title">Limpieza en Seco</h4>
+
+                    <div class="label-group">
+                        <div class="label-sub-grid">
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="12" cy="12" r="10" /><text x="12" y="16" text-anchor="middle"
+                                            font-size="12" fill="white" stroke="none" font-family="Arial">A</text>
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_solvents">Disolventes corrientes</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="12" cy="12" r="10" /><text x="12" y="16" text-anchor="middle"
+                                            font-size="12" fill="white" stroke="none" font-family="Arial">P</text>
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_perclo">Percloroetileno</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <circle cx="12" cy="12" r="10" /><text x="12" y="16" text-anchor="middle"
+                                            font-size="12" fill="white" stroke="none" font-family="Arial">F</text>
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_triclo">Tricloroetano</span>
+                            </div>
+                        </div>
+
+                        <div class="label-item">
+                            <div class="label-svg">
+                                <svg viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="6" y1="20" x2="18" y2="20" stroke-width="1.2" />
+                                </svg>
+                            </div>
+                            <span class="label-text" data-i18n="label_dry_caution">Precaución: Aconsejable secado a máx.
+                                45°</span>
+                        </div>
+
+                        <div class="label-item">
+                            <div class="label-svg">
+                                <svg viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <line x1="5" y1="5" x2="19" y2="19" stroke-width="1.2" />
+                                    <line x1="19" y1="5" x2="5" y2="19" stroke-width="1.2" />
+                                </svg>
+                            </div>
+                            <span class="label-text" data-i18n="label_dry_prohibited">Prohibido limpiar en seco</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Limpieza en Agua y Planchado -->
+                <div class="labels-col">
+                    <h4 data-i18n="wash_iron_title">Agua y Planchado</h4>
+
+                    <div class="label-sub-grid">
+                        <!-- Lavado -->
+                        <div class="label-group">
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M22 10l-1 8a2 2 0 01-2 2H5a2 2 0 01-2-2l-1-8" />
+                                        <path d="M2 10h20" /><text x="12" y="16" text-anchor="middle" font-size="7"
+                                            fill="white" stroke="none" font-weight="bold">30º</text>
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_hand_wash">Lavado a mano</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M22 10l-1 8a2 2 0 01-2 2H5a2 2 0 01-2-2l-1-8" />
+                                        <path d="M2 10h20" /><text x="12" y="16" text-anchor="middle" font-size="7"
+                                            fill="white" stroke="none" font-weight="bold">40º</text>
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_machine_wash">Lavar a máquina</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M22 10l-1 8a2 2 0 01-2 2H5a2 2 0 01-2-2l-1-8" />
+                                        <line x1="4" y1="4" x2="20" y2="20" stroke-width="1.2" />
+                                        <line x1="20" y1="4" x2="4" y2="20" stroke-width="1.2" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_water_prohibited">Prohibido agua</span>
+                            </div>
+                        </div>
+
+                        <!-- Planchado -->
+                        <div class="label-group">
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M4 18h16a3 3 0 00-3-8h-6a4 4 0 00-4 4v4z" />
+                                        <path d="M4 14h3" />
+                                        <circle cx="12" cy="14" r="1" fill="white" stroke="none" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_iron_mild">Suave 110º</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M4 18h16a3 3 0 00-3-8h-6a4 4 0 00-4 4v4z" />
+                                        <path d="M4 14h3" />
+                                        <circle cx="10" cy="14" r="1" fill="white" stroke="none" />
+                                        <circle cx="14" cy="14" r="1" fill="white" stroke="none" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_iron_normal">Normal 150º</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M4 18h16a3 3 0 00-3-8h-6a4 4 0 00-4 4v4z" />
+                                        <line x1="4" y1="4" x2="20" y2="20" stroke-width="1.2" />
+                                        <line x1="20" y1="4" x2="4" y2="20" stroke-width="1.2" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_iron_prohibited">Prohibido planchar</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Secado y Lejía -->
+                    <div class="label-group" style="margin-top: 15px;">
+                        <div class="label-sub-grid">
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M12 3l9 16H3z" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_bleach_ok">Admite lejía</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M12 3l9 16H3z" />
+                                        <line x1="5" y1="7" x2="19" y2="17" stroke-width="1.2" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_bleach_no">Sin lejía</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                                        <circle cx="12" cy="12" r="7" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_dryer">Secadora</span>
+                            </div>
+                            <div class="label-item">
+                                <div class="label-svg">
+                                    <svg viewBox="0 0 24 24">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                                        <line x1="8" y1="6" x2="8" y2="18" />
+                                        <line x1="12" y1="6" x2="12" y2="18" />
+                                        <line x1="16" y1="6" x2="16" y2="18" />
+                                    </svg>
+                                </div>
+                                <span class="label-text" data-i18n="label_hang_dry">Tender sin escurrir</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Limits / Copyright -->
+            <div class="footer-bottom">
+                <p class="legal-text" data-i18n="footer_copyright">&copy; 2026 Punto Sec Tintorería Premium. Todos los
+                    derechos reservados.</p>
+                <div class="footer-links">
+                    <a href="aviso-legal.html" class="legal-text" data-i18n="footer_legal">Aviso Legal</a>
+                    <a href="politica-privacidad.html" class="legal-text" data-i18n="footer_privacy">Política de
+                        Privacidad</a>
+                    <a href="politica-cookies.html" class="legal-text" data-i18n="footer_cookies">Política de
+                        Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookie-banner">
+        <div class="cookie-content">
+            <p class="legal-text" data-i18n="cookie_text">Utilizamos cookies propias y de terceros para mejorar nuestros
+                servicios, analizar tu
+                navegación y ofrecerte una experiencia personalizada. Al hacer clic en "Aceptar", aceptas su uso.</p>
+        </div>
+        <div class="cookie-actions">
+            <button class="btn-cookie btn-cookie-accept" id="accept-cookies" data-i18n="cookie_accept">Aceptar</button>
+            <button class="btn-cookie btn-cookie-reject" id="reject-cookies" data-i18n="cookie_reject">Rechazar</button>
+        </div>
+    </div>
+
+    <!-- Promotional Modal -->
+    <div class="promo-modal-overlay" id="promo-modal">
+        <div class="promo-modal-card">
+            <button class="promo-close-btn" id="promo-close-btn" aria-label="Cerrar modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <!-- Image Panel -->
+            <div class="promo-modal-img-panel">
+                <img src="IMG/promo_tunicas_penitente.png" alt="Promoción Túnica Penitente">
+                <div class="promo-modal-img-overlay"></div>
+                <div class="promo-modal-img-label">
+                    <span>Semana Santa · 2026</span>
+                </div>
+            </div>
+            <!-- Info Panel -->
+            <div class="promo-modal-info-panel">
+                <div class="promo-modal-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Promoción Activa</span>
+                </div>
+                <h2 class="promo-modal-title" data-i18n="promo_05_title">Limpieza y Planchado de Túnica de Penitente</h2>
+                <p class="promo-modal-desc" data-i18n="promo_05_text">Adelántate a la Semana Santa. Servicio completo premium de lavado y planchado artesanal para tu hábito de nazareno (túnica, capa y capirote).</p>
+                <div class="promo-modal-price-box">
+                    <span class="promo-modal-price-label">Precio especial</span>
+                    <span class="promo-modal-price">25€</span>
+                </div>
+                <a href="promociones.html" class="promo-modal-cta" data-i18n="promo_modal_btn">
+                    Aprovechar oferta
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
